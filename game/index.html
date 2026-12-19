@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Courier — 黎明信使</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14102e; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas#game { display: block; width: 100%; height: 100%; background: #2a2350; cursor: crosshair; }
+  #fallback { position: absolute; inset: 0; display: none; color: #ffe9c4; background: #241d4a;
+    align-items: center; justify-content: center; text-align: center; padding: 2rem; font-size: 1.2rem; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Dawn Courier flight game canvas"></canvas>
+  <div id="fallback">Dawn Courier needs a browser with canvas support. Please try a recent desktop browser.</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
